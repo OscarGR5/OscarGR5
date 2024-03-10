@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @OscarGR5
 - 👀 I’m interested in AI & ML
 - 🌱 I’m currently learning AI
-- 💞️ I’m looking to collaborate on AI projects
+- 💞️ I’m looking forward to collaborate on AI and data science projects
   
 
 <!---
