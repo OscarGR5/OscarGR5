@@ -1,7 +1,24 @@
-- 👋 Hi, I’m @OscarGR5
-- 👀 I’m interested in AI & ML
-- 🌱 I’m currently learning AI
-- 💞️ I’m looking forward to collaborate on AI and data science projects
+# Hi, I'm Óscar
+
+Interested in building practical tools around:
+
+* Artificial Intelligence & Machine Learning
+* Python and data analysis
+* Financial markets and quantitative tools
+* Crypto, DeFi and blockchain
+* Automation and dashboards
+
+### Current focus
+
+* Improving my AI/ML skills
+* Building useful data-driven applications
+* Exploring quantitative finance and financial software
+* Learning more about blockchain and DeFi
+
+---
+
+Always learning, building, and refining.
+
   
 
 <!---
